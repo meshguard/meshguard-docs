@@ -6,14 +6,14 @@ The PRD describes twelve months of product, compliance, customer, and standards 
 
 - Publish AGT integration docs.
 - Resolve all open decisions.
-- Freeze the SDK strategy pivot and add maintenance notices.
+- Document AGT as an added integration path across existing SDKs and framework integrations.
 - Publish control-plane PDP, audit, and identity contracts.
 - Reposition docs around the neutral control plane narrative.
 
 ## Phase 1
 
 - Harden `meshguard` around mandatory tenant scoping, PDP HTTP fallback, audit schema, identity/SPIFFE design, and load-test targets.
-- Enhance `meshguard-action` toward policy-as-code PR review and historical dry-run workflows.
+- Enhance `meshguard-action` toward policy-as-code PR review and historical dry-run workflows across SDK, AGT, sidecar, and proxy enforcement paths.
 - Document operator console v2 requirements for fleet, policy, audit, identity, alerting, RBAC, and tenant administration.
 
 ## Phase 2
@@ -33,4 +33,3 @@ The PRD describes twelve months of product, compliance, customer, and standards 
 - External pen test.
 - SOC 2, HIPAA, ISO 27001, FedRAMP, PCI, FINRA, and audit-firm attestations.
 - Public named reference customers and analyst coverage.
-

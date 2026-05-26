@@ -242,6 +242,38 @@ data "meshguard_policies" "all" {}
 |-----------|-------------|
 | `policies` | List of policy objects |
 
+## Regulated Blueprint Bootstrap
+
+Use Terraform to make regulated MeshGuard configuration reviewable and repeatable. A production blueprint should manage agents, policy packs, and alert channels in the same change process as the surrounding cloud and Kubernetes deployment.
+
+```hcl
+resource "meshguard_agent" "hipaa_clinical_assistant" {
+  name       = "clinical-assistant-prod"
+  trust_tier = "trusted"
+  tags       = ["production", "hipaa", "ephi"]
+  metadata = {
+    owner               = "clinical-platform"
+    data_classification = "ephi"
+    evidence_profile    = "hipaa-quarterly"
+  }
+}
+
+resource "meshguard_policy" "hipaa_agent_governance" {
+  name    = "hipaa-agent-governance"
+  content = file("policies/hipaa-agent-governance.yaml")
+}
+
+resource "meshguard_alert_channel" "regulated_security_ops" {
+  type           = "webhook"
+  endpoint       = var.security_webhook_url
+  webhook_secret = var.security_webhook_secret
+  severity       = "critical"
+  triggers       = ["deny", "error", "rate_limit"]
+}
+```
+
+For HIPAA, FedRAMP Moderate, and FINRA deployments, keep Terraform plan/apply transcripts with the evidence bundle. They prove which agents, policies, alert channels, and policy digests were active for the reporting period.
+
 ## Complete Example
 
 ```hcl

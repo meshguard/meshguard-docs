@@ -79,6 +79,7 @@ export default defineConfig({
 
     nav: [
       { text: 'Guide', link: '/guide/getting-started' },
+      { text: 'AGT', link: '/integrations/agt' },
       { text: 'Integrations', link: '/integrations/overview' },
       { text: 'API', link: '/api/overview' },
       { text: 'Issues', link: 'https://github.com/meshguard/issues' },
@@ -101,6 +102,7 @@ export default defineConfig({
           items: [
             { text: 'Agent Identity', link: '/guide/identity' },
             { text: 'Policies', link: '/guide/policies' },
+            { text: 'Migrating from AGT Local', link: '/guide/migrating-from-agt-local' },
             { text: 'Trust Scoring & Delegation', link: '/guide/trust-scoring' },
             { text: 'Anomaly Detection', link: '/guide/anomaly-detection' },
             { text: 'Role-Based Access Control', link: '/guide/rbac' },
@@ -110,6 +112,7 @@ export default defineConfig({
             { text: 'Compliance Reports', link: '/guide/compliance-reports' },
             { text: 'Analytics Dashboard', link: '/guide/analytics' },
             { text: 'Alerting', link: '/guide/alerting' },
+            { text: 'SIEM Egress', link: '/guide/siem-egress' },
             { text: 'Agent Discovery', link: '/guide/agent-discovery' },
             { text: 'OpenTelemetry Integration', link: '/guide/otel' },
             { text: 'CLI Reference', link: '/guide/cli' },
@@ -119,6 +122,7 @@ export default defineConfig({
           text: 'Deployment',
           items: [
             { text: 'Self-Hosted', link: '/guide/self-hosted' },
+            { text: 'Multi-Cloud & Air-Gapped', link: '/guide/deployment/multi-cloud-sovereign-airgap' },
             { text: 'Guardian Sidecar', link: '/guide/guardian-sidecar' },
             { text: 'Enterprise', link: '/guide/enterprise' },
           ]
@@ -142,6 +146,7 @@ export default defineConfig({
           text: 'SDKs',
           items: [
             { text: 'Overview', link: '/integrations/overview' },
+            { text: 'Microsoft AGT', link: '/integrations/agt' },
             { text: 'Python SDK', link: '/integrations/python' },
             { text: 'JavaScript SDK', link: '/integrations/javascript' },
             { text: '.NET SDK', link: '/integrations/dotnet' },
@@ -170,6 +175,35 @@ export default defineConfig({
           items: [
             { text: 'Terraform Provider', link: '/integrations/terraform' },
             { text: 'GitHub Action', link: '/integrations/github-action' },
+          ]
+        }
+      ],
+      '/concepts/': [
+        {
+          text: 'AGT Response',
+          items: [
+            { text: 'AGT Architecture', link: '/concepts/agt-architecture' },
+            { text: 'Streaming, Sidecar & Egress', link: '/concepts/streaming-sidecar-egress' },
+            { text: 'Federation', link: '/concepts/federation' },
+            { text: 'Cost Governance', link: '/concepts/cost-governance' },
+            { text: 'Data Lineage', link: '/concepts/data-lineage' },
+          ]
+        }
+      ],
+      '/strategy/': [
+        {
+          text: 'Execution',
+          items: [
+            { text: 'Open Decisions', link: '/strategy/open-decisions' },
+            { text: 'Phase Compression Plan', link: '/strategy/phase-compression-plan' },
+          ]
+        }
+      ],
+      '/blueprints/': [
+        {
+          text: 'Blueprints',
+          items: [
+            { text: 'Regulated Industries', link: '/blueprints/regulated-industries' },
           ]
         }
       ],

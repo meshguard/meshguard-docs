@@ -3,74 +3,70 @@ layout: home
 
 hero:
   name: MeshGuard
-  text: Governance Control Plane for AI Agents
-  tagline: Identity, policy, and audit infrastructure for enterprise AI agent ecosystems.
+  text: Neutral Control Plane for AI Agent Governance
+  tagline: Microsoft Agent Governance Toolkit in your code. MeshGuard running your fleet.
   image:
     src: /logo.png
     alt: MeshGuard
   actions:
     - theme: brand
-      text: Get Started
-      link: /guide/getting-started
+      text: Connect AGT
+      link: /integrations/agt
     - theme: alt
-      text: View SDK
-      link: /integrations/python
+      text: Architecture
+      link: /concepts/agt-architecture
 
 features:
   - icon: 🔐
-    title: Agent Identity
-    details: Issue verifiable credentials to agents with trust tiers. Know exactly who is making every request.
+    title: Neutral PDP
+    details: Use AGT, LangChain, CrewAI, Bedrock, Vertex, OpenAI Agents, or custom PEPs against one managed policy decision plane.
   - icon: 📋
-    title: Policy Engine
-    details: Define rules for what agents can and cannot do. Enforce at delegation boundaries in real-time.
+    title: Policy as Code
+    details: Keep AGT-compatible YAML in Git, dry-run changes against historical decisions, then promote with review and rollback.
   - icon: 📊
-    title: Audit Trail
-    details: Capture complete execution traces with context propagation. Query and analyze agent behavior.
+    title: Tamper-Evident Audit
+    details: Capture agent, operator, identity, and policy events in one exportable audit stream with cryptographic integrity.
   - icon: ⚡
-    title: Sub-ms Latency
-    details: Policy decisions in under 1ms. No performance penalty for governance.
+    title: Fleet Operations
+    details: Run sub-ms policy decisions, SIEM egress, SSO, SCIM, RBAC, alerting, and tenant isolation for production fleets.
   - icon: 🔗
-    title: Easy Integration
-    details: Python SDK with LangChain, CrewAI, and AutoGPT support. Or use the REST API directly.
+    title: Portable Deployments
+    details: Operate as managed SaaS, dedicated tenant, customer cloud, self-hosted Kubernetes, sovereign cloud, or air-gapped bundle.
   - icon: 🚨
-    title: Real-time Alerting
-    details: Get notified via webhook, Slack, or email when policies are violated.
+    title: Regulated Ready
+    details: Blueprinted paths for HIPAA, FedRAMP Moderate, SOC 2, PCI, FINRA, ISO 27001, and data residency reviews.
 ---
 
 ## Quick Install
 
 ```bash
-pip install meshguard
+pip install meshguard-agt
 ```
 
 ```python
-from meshguard import MeshGuardClient
+from meshguard_agt import configure_agt_with_meshguard
 
-client = MeshGuardClient(
+kernel = configure_agt_with_meshguard(
     gateway_url="https://your-gateway.meshguard.app",
-    agent_token="your-token"
+    tenant_id="acme-corp",
+    agent_token="your-token",
+    features=["policy", "audit", "identity", "trust", "mcp"],
 )
-
-# Check if an action is allowed
-decision = client.check("read:contacts")
-if decision.allowed:
-    # Proceed with the action
-    pass
 ```
 
 ## Why MeshGuard?
 
-When Agent A delegates to Agent B, traditional identity controls break down:
+AGT is the right in-process governance kernel for many teams. MeshGuard is the neutral control plane that makes those governed agents operable across vendors, clouds, tenants, and regulated environments.
 
-- ❌ No identity verification for agent-to-agent calls
-- ❌ Zero policy enforcement at delegation boundaries
-- ❌ Incomplete audit trails across agent chains
-- ❌ Compliance risk for regulated industries
+- One PDP RPC contract for AGT, LangChain, Bedrock, Vertex, OpenAI Agents, Claude, and custom agents.
+- One operator console for policy lifecycle, SSO, SCIM, RBAC, audit query, alerting, SIEM egress, and tenant administration.
+- One portable deployment model across MeshGuard SaaS, customer-owned cloud, sovereign regions, self-hosted Kubernetes, and air-gapped installs.
+- One audit stream that customers can export, verify, and take with them.
 
-**MeshGuard fixes this** by providing a governance control plane purpose-built for AI agent ecosystems.
+MeshGuard does not compete with the agent framework. MeshGuard governs the fleet.
 
-## Trusted By
+## Strategic Path
 
-MeshGuard is designed for teams building production AI agent systems in healthcare, finance, and enterprise environments.
+Start with [AGT integration](/integrations/agt), then move local YAML policies into [policy-as-code](/guide/migrating-from-agt-local). For architecture and PEP/PDP boundaries, see [AGT and MeshGuard architecture](/concepts/agt-architecture).
 
-[Get Started →](/guide/getting-started)
+[Connect AGT →](/integrations/agt)

@@ -25,3 +25,7 @@ MeshGuard is the governance layer for enterprise AI agent ecosystems. These docs
 
 ## Contact
 support@meshguard.app
+
+## Agent search
+
+- [Site search for agents](https://docs.meshguard.app/.well-known/search?q=your+question): GET with `q` (POST with a plain-text or JSON `{"q": "..."}` body also works). Returns matching page content in Markdown, not a generated answer.

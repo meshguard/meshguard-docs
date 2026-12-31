@@ -33,7 +33,7 @@ OpenAI provides safety features — the Moderation API, system-level safety trai
 - Python 3.10+
 - OpenAI API key
 - `openai-agents` SDK installed
-- MeshGuard account ([sign up free](https://meshguard.app))
+- MeshGuard account ([sign up free](https://meshguard.app/signup))
 
 ## Installation
 

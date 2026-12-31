@@ -20,7 +20,7 @@ Requires .NET 8+ and Semantic Kernel 1.x.
 
 ### 1. Get Your Credentials
 
-Sign up at [meshguard.app](https://meshguard.app) or use your existing credentials. You'll need your **Gateway URL** and an **API key**.
+Sign up at [meshguard.app/signup](https://meshguard.app/signup) or use your existing credentials. You'll need your **Gateway URL** and an **API key**.
 
 ### 2. Add Governance to Your Kernel
 

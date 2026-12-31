@@ -30,7 +30,7 @@ openclaw plugins install meshguard-openclaw
 
 ### 1. Get MeshGuard Credentials
 
-Sign up at [meshguard.app](https://meshguard.app) and create an agent to get:
+Sign up at [meshguard.app/signup](https://meshguard.app/signup) and create an agent to get:
 - **API Key** (`msk_xxx`)
 - **Agent ID** (`agent_xxx`)
 

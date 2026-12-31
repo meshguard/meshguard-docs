@@ -14,7 +14,7 @@ This installs the MeshGuard SDK with LangChain extras.
 
 ### 1. Get Your Credentials
 
-Sign up at [meshguard.app](https://meshguard.app) or use your existing credentials:
+Sign up at [meshguard.app/signup](https://meshguard.app/signup) or use your existing credentials:
 
 ```bash
 export MESHGUARD_GATEWAY_URL="https://dashboard.meshguard.app"

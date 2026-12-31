@@ -18,7 +18,8 @@ MeshGuard is the governance layer for enterprise AI agent ecosystems. These docs
 - API: /api/overview — gateway, admin, analytics, billing endpoints
 
 ## Related sites
-- Marketing & sign-up: https://meshguard.app
+- Marketing: https://meshguard.app
+- Sign-up: https://meshguard.app/signup
 - Conceptual guides and comparisons: https://learn.meshguard.app
 - Dashboard: https://dashboard.meshguard.app
 - Status: https://status.meshguard.app

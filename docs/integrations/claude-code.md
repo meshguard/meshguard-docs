@@ -43,7 +43,7 @@ Claude Code has a built-in permission system (allow/deny lists in `.claude/setti
 
 - Python 3.9+
 - Claude Code CLI installed (`npm install -g @anthropic-ai/claude-code`)
-- MeshGuard account ([sign up free](https://meshguard.app))
+- MeshGuard account ([sign up free](https://meshguard.app/signup))
 
 ## Installation
 

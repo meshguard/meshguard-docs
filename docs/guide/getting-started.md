@@ -5,7 +5,7 @@ Get your AI agents governed with MeshGuard in minutes.
 ## 1. Create Your Account
 
 ### Option A: Via Website (Recommended)
-Visit [meshguard.app](https://meshguard.app) and chat with Scout. Say **"Create account"** or **"Start free"** to begin.
+Visit [meshguard.app/signup](https://meshguard.app/signup), fill in your organization name and work email, and optionally enter a name for your first agent.
 
 You'll receive:
 - **API Key** (`msk_...`) — Identifies your organization
@@ -18,7 +18,7 @@ These tokens are shown only once. Store them securely!
 
 ### Option B: Via API
 ```bash
-curl -X POST https://dashboard.meshguard.app/signup \
+curl -X POST https://dashboard.meshguard.app/signup/ \
   -H "Content-Type: application/json" \
   -d '{
     "name": "Your Company",

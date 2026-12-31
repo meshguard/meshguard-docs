@@ -4,7 +4,7 @@ Govern your first agent in 2 minutes.
 
 ## 1. Sign Up
 
-Go to [meshguard.app](https://meshguard.app) → Chat **"Create account"** → Get credentials
+Go to [meshguard.app/signup](https://meshguard.app/signup) → Fill in your organization name and work email, and optionally a first agent name → Get credentials
 
 ## 2. Install
 
